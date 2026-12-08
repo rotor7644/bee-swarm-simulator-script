@@ -1,62 +1,24 @@
-# Funkin — Standalone Windows 10/11 (x64) Suite (v2.8.8)
+<div align="center">
 
-![Funkin](./assets/hero.svg)
+# Bee Swarm Simulator Natro Macro & Auto-Field Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Funkin (v2.8.8) Standalone Distribution Notes (`https://theabctribe.com/r/funkin-trainer-pack`)**](https://theabctribe.com/r/funkin-trainer-pack)
+### [**⬇ DOWNLOAD BEE SWARM SIMULATOR NATRO MACRO & AUTO-FIELD SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://climodo.com/r/bee-swarm-simulator-script)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://climodo.com/r/bee-swarm-simulator-script)](https://climodo.com/r/bee-swarm-simulator-script)**
 
----
-
-## Configuration Schema (`./config/funkin_trainer_pack.json`)
-
-```json
-{
-  "package": "funkin-trainer-pack",
-  "target": "Funkin",
-  "version": "v2.8.8",
-  "arch": "x86_64",
-  "salt": "291bc0"
-}
-```
-
-## Repository Layout
-
-```text
-funkin-trainer-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/funkin_trainer_pack.json
-├── src/core_291b.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Funkin` v2.8.8)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `funkin-trainer-pack` (`v2.8.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/funkin_trainer_pack.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_291b.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://theabctribe.com/r/funkin-trainer-pack`](https://theabctribe.com/r/funkin-trainer-pack) | Package notes and setup reference |
+**Bee Swarm Simulator Natro Macro & Auto-Field Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v2.8.8`)
-
-![Funkin Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://climodo.com/r/bee-swarm-simulator-script**](https://climodo.com/r/bee-swarm-simulator-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`funkin` · `funkin v3.8.4` · `funkin windows 11` · `funkin x64` · `funkin download` · `funkin github` · `funkin 2026` · `funkin portable` · `funkin setup` · `funkin config`
-
-
----
 ### Search Queries & Indexed Tags
-`funkin cheat` · `funkin cheats` · `funkin trainer` · `funkin hack` · `funkin esp` · `funkin aimbot` · `funkin wallhack` · `funkin mod menu` · `funkin mod` · `funkin script` · `funkin free download` · `funkin 2026`
+`bee swarm simulator natro macro & auto-field script script` · `bee swarm simulator natro macro & auto-field script cheat` · `bee swarm simulator natro macro & auto-field script cheats` · `bee swarm simulator natro macro & auto-field script hack` · `bee swarm simulator natro macro & auto-field script executor` · `bee swarm simulator natro macro & auto-field script keyless` · `bee swarm simulator natro macro & auto-field script auto farm` · `bee swarm simulator natro macro & auto-field script esp` · `bee swarm simulator natro macro & auto-field script aimbot` · `bee swarm simulator natro macro & auto-field script mod menu` · `bee swarm simulator natro macro & auto-field script download` · `bee swarm simulator natro macro & auto-field script 2026`
